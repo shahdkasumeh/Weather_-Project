@@ -1,0 +1,15 @@
+@base_url = https://api.openweathermap.org/data/2.5
+@api_key = c4315f7547d964c3b7126b6534e470dc
+
+
+### 2. الطقس في دمشق
+GET {{base_url}}/weather?q=Damascus,SYR&appid={{api_key}}&units=metric&lang=ar
+
+### 3. الطقس في اللاذقية  
+GET {{base_url}}/weather?q=Latakia,SYR&appid={{api_key}}&units=metric&lang=ar
+
+### 4. توقعات الطقس في دمشق
+GET {{base_url}}/forecast?q=Damascus,SYR&appid={{api_key}}&units=metric&lang=ar
+
+### 5. الطقس بالإحداثيات
+GET {{base_url}}/weather?lat=33.5138&lon=36.2765&appid={{api_key}}&units=metric&lang=ar
